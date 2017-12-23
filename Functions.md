@@ -1,0 +1,5 @@
+# Functions
+List of all CLAF functions.
+
+* [Hook](Hook)
+* [ErrorIfNil](ErrorIfNil)
