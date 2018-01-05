@@ -1,5 +1,5 @@
 ```lua
-Hook(event: string, callback: function, ID: any(optional)) -> ID: string
+Hook(event: string, callback: function, ID: any(optional)) -> string
 ```
 
 Wrapper for standard [`hook.Add`](http://wiki.garrysmod.com/page/hook/Add).
@@ -10,4 +10,4 @@ Wrapper for standard [`hook.Add`](http://wiki.garrysmod.com/page/hook/Add).
 * `ID: any(optional)` - the hook ID. Can be used for replacing or removing this hook. If ID isn't specified, it will be generated automatically and returned.
 
 ## Returns
-* `ID: string` - the hook ID. Can be used for controlling hooks with automatically generated names.
+* `string` - the hook ID. Can be used for controlling hooks with automatically generated names.
