@@ -4,3 +4,4 @@ List of all CLAF functions.
 * [`Hook()`](Hook)
 * [`ErrorIfNil()`](ErrorIfNil)
 * [`Enum()`](Enum)
+* [`TODO()`](TODO)
