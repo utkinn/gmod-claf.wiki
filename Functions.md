@@ -5,4 +5,11 @@ List of all CLAF functions.
 * [`ErrorIfNil()`](ErrorIfNil)
 * [`Enum()`](Enum)
 * [`TODO()`](TODO)
+* [`Signal()`](Signal)
 * [`Entity:GetHealth()`](Entity_GetHealth)
+* [`Player:IsAlive()`](Player_IsAlive)
+* [`Player:GetArmor()`](Entity_GetArmor)
+
+<!-- Entry template
+* [`()`]()
+ -->
