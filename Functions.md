@@ -5,3 +5,4 @@ List of all CLAF functions.
 * [`ErrorIfNil()`](ErrorIfNil)
 * [`Enum()`](Enum)
 * [`TODO()`](TODO)
+* [`Entity:GetHealth()`](Entity_GetHealth)
