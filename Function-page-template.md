@@ -1,11 +1,11 @@
-```lua
-sample(arg: any) -> any
-```
+    ```lua
+    sample(arg: any) -> any
+    ```
 
-Description
+    Description
 
-## Arguments
-* `arg: any` - description.
+    ## Arguments
+    * `arg: any` - description.
 
-## Returns
-* `any` - description.
+    ## Returns
+    * `any` - description.
