@@ -7,6 +7,8 @@ List of all CLAF functions.
 * [`Enum()`](Enum)
 * [`TODO()`](TODO)
 * [`Signal()`](Signal)
+* [`IsEven()`](IsEven)
+* [`IsOdd()`](IsOdd)
 
 ## Aliases ([`aliases.lua`](https://github.com/javabird25/gmod-claf/blob/master/lua/shared/aliases.lua))
 * [`Entity:GetHealth()`](Entity_GetHealth)
