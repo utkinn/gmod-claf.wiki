@@ -21,6 +21,7 @@ List of all CLAF functions.
 * [`Zip()`](Zip)
 
 
+[Function page template](Function_page_template)
 <!-- Entry template
 * [`()`]()
  -->
