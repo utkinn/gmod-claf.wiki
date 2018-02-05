@@ -7,6 +7,7 @@ List of all CLAF functions.
 * [`Enum()`](Enum)
 * [`TODO()`](TODO)
 * [`Signal()`](Signal)
+* [`QuickNetMessage()`](QuickNetMessage)
 * [`IsEven()`](IsEven)
 * [`IsOdd()`](IsOdd)
 
