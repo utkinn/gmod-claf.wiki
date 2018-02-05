@@ -15,6 +15,7 @@ List of all CLAF functions.
 * [`Entity:GetHealth()`](Entity_GetHealth)
 * [`Player:IsAlive()`](Player_IsAlive)
 * [`Player:GetArmor()`](Player_GetArmor)
+* [`Run()`](Run)
 
 ## Functional programming ([`functional.lua`](https://github.com/javabird25/gmod-claf/blob/master/lua/shared/functional.lua))
 * [`Map()`](Map)
