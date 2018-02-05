@@ -8,7 +8,7 @@ List of all CLAF functions.
 * [`Signal()`](Signal)
 * [`Entity:GetHealth()`](Entity_GetHealth)
 * [`Player:IsAlive()`](Player_IsAlive)
-* [`Player:GetArmor()`](Entity_GetArmor)
+* [`Player:GetArmor()`](Player_GetArmor)
 
 <!-- Entry template
 * [`()`]()
