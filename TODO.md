@@ -1,5 +1,5 @@
 ```lua
-TODO()
+TODO(reason: string(optional))
 ```
 
-Always creates an error "not implemented".
+Always creates an error "not implemented". Also prints `reason` when provided.
