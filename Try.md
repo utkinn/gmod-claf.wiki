@@ -1,5 +1,5 @@
 ```lua
-Try(try: function, catch: (function(string))(optional), finally: function(optional))
+Try(try: function, catch: function[string](optional), finally: function(optional))
 ```
 
 Runs the `try` function. If an error occurs during the execution, `catch` is called and error message is passed as a parameter. `finally` function is always ran regardless of any errors.
