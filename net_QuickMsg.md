@@ -1,5 +1,5 @@
 ```lua
-QuickNetMessage(networkString: string, receiver: Player(serverside only), data: any...)
+net.QuickMsg(networkString: string, receiver: Player(serverside only), data: any...)
 ```
 
 Shortcut for:
@@ -23,5 +23,5 @@ net.SendToServer()
 ```
 can be replaced with
 ```lua
-QuickNetMessage('SendAge', 3, true)
+net.QuickMsg('SendAge', 3, true)
 ```
