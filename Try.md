@@ -1,0 +1,40 @@
+```lua
+Try(try: function, catch: (function(string))(optional), finally: function(optional))
+```
+
+Runs the `try` function. If an error occurs during the execution, `catch` is called and error message is passed as a parameter. `finally` function is always ran regardless of any errors.
+
+## Example
+```lua
+local badThing = nil
+
+function getName(thing)
+    return thing.name
+end
+
+Try(function()
+    getName(badThing)    -- error!
+end,
+-- catch
+function()
+    print 'something went wrong'
+end)
+```
+
+Demonstrating `finally` block:
+
+```lua
+Try(function()
+    openFile 'users.db'    -- Imaginary file open function. Throws error if file can't be open.
+
+   -- use file
+end,
+-- catch
+function()
+    print "can't open user database"
+end,
+-- finally
+function()
+    closeFile 'users.db'
+end
+```
