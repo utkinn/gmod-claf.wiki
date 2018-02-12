@@ -25,3 +25,10 @@ print(anyIsOdd)    -- Prints "false"
 anyIsDead = Any(function(x) return not x:IsAlive() end, player.GetAll())
 print(anyIsDead)
 ```
+
+## See also
+* [`One()`](One)
+* [`Few()`](Few)
+* [`Count()`](Count)
+* [`All()`](All)
+* [`None()`](None)

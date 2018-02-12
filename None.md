@@ -19,3 +19,10 @@ local numbers = {3, 5, 15}
 noneIsEven = None(function(x) return IsEven(x) end, numbers)
 print(noneIsEven)    -- Prints "true"
 ```
+
+## See also
+* [`One()`](One)
+* [`Few()`](Few)
+* [`Count()`](Count)
+* [`All()`](All)
+* [`Any()`](Any)
