@@ -1,5 +1,5 @@
 ```lua
-Any(table, predicate: function[any -> bool](optional)) -> bool
+Any({any}, predicate: function[any -> bool](optional)) -> bool
 ```
 
 Returns `true` if any value in the table matches the given predicate (if the `predicate` function returns `true` when the value is passed to it), `false` otherwise.  
@@ -9,20 +9,20 @@ If `predicate` is not supplied, returns `true` if any table value is equal to `t
 ```lua
 -- Check if there is odd number in the table
 local numbers = {2, 20, 100, 1}
-local anyIsOdd = Any(function(x) return IsOdd(x) end, numbers)
+local anyIsOdd = Any(numbers, function(x) return IsOdd(x) end)
 print(anyIsOdd)    -- Prints "true"
 ```
 
 ```lua
 -- Check if there is any odd number in the table
 local numbers = {2, 20, 660}
-local anyIsOdd = Any(function(x) return IsOdd(x) end, numbers)
+local anyIsOdd = Any(numbers, function(x) return IsOdd(x) end)
 print(anyIsOdd)    -- Prints "false"
 ```
 
 ```lua
 -- Check if any player is dead
-local anyIsDead = Any(function(x) return not x:IsAlive() end, player.GetAll())
+local anyIsDead = Any(player.GetAll(), function(x) return not x:IsAlive() end)
 print(anyIsDead)
 ```
 

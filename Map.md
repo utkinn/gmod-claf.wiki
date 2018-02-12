@@ -1,14 +1,14 @@
 ```lua
-Map(editor: function[any -> any], {any}...) -> {any} or {{any}}
+Map({any}, editor: function[any -> any]) -> {any}
 ```
 
-Applies the `editor` function to all elements of the provided tables.  
-Source tables are not modified. This function returns the modified table copy, if a single one is provided; otherwise returns a table of modified copies.
+Applies the `editor` function to all elements of the provided table.  
+Source table is not modified. This function returns the modified table copy.
 
 ## Example
 ```lua
 local numbers = {1, 2, 3, 4, 5}
-local numbers = Map(function(x) return x * 2 end, numbers)
+local numbers = Map(numbers, function(x) return x * 2 end)
 PrintTable(numbers)
 
 --[[ Output:

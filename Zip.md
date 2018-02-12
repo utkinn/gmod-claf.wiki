@@ -1,5 +1,5 @@
 ```lua
-Zip({any}...) -> {{any}}
+Zip({{any}}) -> {{any}}
 ```
 
 Creates and returns a zipped table.
@@ -12,7 +12,7 @@ local a = {0, 1, 2, 3}
 local b = {4, 5, 6, 7}
 local c = {8, 9, 10, 11}
 
-result = Zip(a, b, c)
+result = Zip {a, b, c}
 
 --[[
 a | b | c

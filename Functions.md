@@ -24,6 +24,7 @@ Functions that just call another functions.
 Means of functional programming for making your code easier and shorter.
 * [`Map()`](Map)
 * [`Filter()`](Filter)
+* [`FilterKeyed()`](FilterKeyed)
 * [`Any()`](Any)
 * [`All()`](All)
 * [`None()`](None)

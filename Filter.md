@@ -1,16 +1,16 @@
 ```lua
-Filter(predicate: function[any -> bool], tables...) -> {any} or {{any}}
+Filter({any}, predicate: function[any -> bool]) -> {any}
 ```
 
-Filters the provided tables.  
+Filters the provided table.  
 A value is kept if the `predicate` function returns `true` when the value is passed to it.  
-Source tables are not modified. This function returns the modified table copy, if a single one is provided; otherwise returns a table of modified copies.
+Source table is not modified. This function returns the modified table copy.
 
 ## Example
 ```lua
 -- Keep even numbers only
 local numbers = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10}
-local numbers = Filter(function(x) return IsEven(x) end, numbers)
+local numbers = Filter(numbers, function(x) return IsEven(x) end)
 PrintTable(numbers)
 
 --[[ Output:
