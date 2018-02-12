@@ -1,5 +1,5 @@
 ```lua
-Map(editor: function(any) -> any, tables...) -> (table-of-any or table-of-tables)
+Map(editor: function[any -> any], tables...) -> {any} or {{any}}
 ```
 
 Applies the `editor` function to all elements of the provided tables.  
