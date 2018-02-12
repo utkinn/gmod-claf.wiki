@@ -1,5 +1,5 @@
 ```lua
-IsEven(x: number) -> bool
+IsEven(number) -> bool
 ```
 
 Returns `true` if `x` is even, `false` otherwise.
