@@ -10,7 +10,7 @@ Source tables are not modified. This function returns the modified table copy, i
 ```lua
 -- Keep even numbers only
 local numbers = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10}
-numbers = Filter(function(x) return IsEven(x) end, numbers)
+local numbers = Filter(function(x) return IsEven(x) end, numbers)
 PrintTable(numbers)
 
 --[[ Output:

@@ -16,8 +16,8 @@ Try(function()
     getName(badThing)    -- error!
 end,
 -- catch
-function()
-    print 'something went wrong'
+function(errorMessage)
+    print 'something went wrong: '..errorMessage
 end)
 ```
 

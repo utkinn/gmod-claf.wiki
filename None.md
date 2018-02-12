@@ -9,14 +9,14 @@ If `predicate` is not supplied, returns `true` if no table values are equal to `
 ```lua
 -- Check if there is no odd numbers
 local numbers = {2, 20, 100, 1}
-noneIsOdd = None(function(x) return IsOdd(x) end, numbers)
+local noneIsOdd = None(function(x) return IsOdd(x) end, numbers)
 print(noneIsOdd)    -- Prints "false"
 ```
 
 ```lua
 -- Check if there is no even numbers
 local numbers = {3, 5, 15}
-noneIsEven = None(function(x) return IsEven(x) end, numbers)
+local noneIsEven = None(function(x) return IsEven(x) end, numbers)
 print(noneIsEven)    -- Prints "true"
 ```
 

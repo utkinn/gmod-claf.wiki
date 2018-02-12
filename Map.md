@@ -8,7 +8,7 @@ Source tables are not modified. This function returns the modified table copy, i
 ## Example
 ```lua
 local numbers = {1, 2, 3, 4, 5}
-numbers = Map(function(x) return x * 2 end, numbers)
+local numbers = Map(function(x) return x * 2 end, numbers)
 PrintTable(numbers)
 
 --[[ Output:

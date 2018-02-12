@@ -9,20 +9,20 @@ If `predicate` is not supplied, returns `true` if any table value is equal to `t
 ```lua
 -- Check if there is odd number in the table
 local numbers = {2, 20, 100, 1}
-anyIsOdd = Any(function(x) return IsOdd(x) end, numbers)
+local anyIsOdd = Any(function(x) return IsOdd(x) end, numbers)
 print(anyIsOdd)    -- Prints "true"
 ```
 
 ```lua
 -- Check if there is any odd number in the table
 local numbers = {2, 20, 660}
-anyIsOdd = Any(function(x) return IsOdd(x) end, numbers)
+local anyIsOdd = Any(function(x) return IsOdd(x) end, numbers)
 print(anyIsOdd)    -- Prints "false"
 ```
 
 ```lua
 -- Check if any player is dead
-anyIsDead = Any(function(x) return not x:IsAlive() end, player.GetAll())
+local anyIsDead = Any(function(x) return not x:IsAlive() end, player.GetAll())
 print(anyIsDead)
 ```
 
