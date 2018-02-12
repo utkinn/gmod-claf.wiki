@@ -1,5 +1,5 @@
 ```lua
-ErrorIfNil(any: any)
+ErrorIfNil(any)
 ```
 
 Throws an error if the passed argument is `nil`.
