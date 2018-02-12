@@ -1,5 +1,5 @@
 ```lua
-net.QuickMsg(networkString: string, receiver: Player(serverside only), data: any...)
+net.QuickMsg(networkString: string, receiver: Player(serverside only), any...)
 ```
 
 Shortcut for:
@@ -12,7 +12,7 @@ net.Send(ToServer)()
 ## Arguments
 * `networkString: string` - the network string to use.
 * `receiver: Player(serverside only)` - the receiver of the message.
-* `data: any...` - data to transfer.
+* `any...` - data to transfer.
 
 ## Example
 ```lua
