@@ -1,5 +1,5 @@
 ```lua
-Max(table) -> any
+Max({any}) -> any
 ```
 
 Returns the maximal value from the table.

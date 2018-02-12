@@ -1,5 +1,5 @@
 ```lua
-Enum(constantNames: {string}) -> {number}
+Enum(constantNames: {string}) -> enum
 ```
 
 Creates an [enum](https://en.wikipedia.org/wiki/Enumerated_type).  

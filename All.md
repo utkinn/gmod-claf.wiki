@@ -1,5 +1,5 @@
 ```lua
-All(table, predicate: (function(any) -> bool)(optional)) -> bool
+All(table, predicate: function[any -> bool](optional)) -> bool
 ```
 
 Returns `true` if all values in the table matches the given predicate (if the `predicate` function returns `true` when the value is passed to it), `false` otherwise.  

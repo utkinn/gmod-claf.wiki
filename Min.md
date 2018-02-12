@@ -1,5 +1,5 @@
 ```lua
-Min(table) -> any
+Min({any}) -> any
 ```
 
 Returns the minimal value from the table.

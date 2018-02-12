@@ -1,5 +1,5 @@
 ```lua
-None(table, predicate: (function(any) -> bool)(optional)) -> bool
+None(table, predicate: function[any -> bool](optional)) -> bool
 ```
 
 Returns `true` if no values in the table matches the given predicate (if the `predicate` function returns `true` when the value is passed to it), `false` otherwise.  

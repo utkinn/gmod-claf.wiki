@@ -1,5 +1,5 @@
 ```lua
-Zip(tables...) -> table-of-tables
+Zip({any}...) -> {{any}}
 ```
 
 Creates and returns a zipped table.
@@ -37,6 +37,6 @@ a | b | c
     {2, 6, 10},
     {3, 7, 11}
 }
-    
+
 ]]
 ```
