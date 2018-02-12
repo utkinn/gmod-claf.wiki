@@ -4,7 +4,9 @@ Zip({any}...) -> {{any}}
 
 Creates and returns a zipped table.
 
-Imagine like the supplied tables are put vertically side-by-side and each row is put to a separate table, then that rows' tables are put together in a container table:
+Imagine like the supplied tables are put vertically side-by-side and each row is put to a separate table,
+then that rows' tables are put together in a container table:
+
 ```lua
 local a = {0, 1, 2, 3}
 local b = {4, 5, 6, 7}

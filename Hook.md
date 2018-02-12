@@ -2,7 +2,7 @@
 Hook(event: string, callback: function, ID: any(optional)) -> string
 ```
 
-Wrapper for standard [`hook.Add`](http://wiki.garrysmod.com/page/hook/Add).
+Wrapper for standard [`hook.Add()`](http://wiki.garrysmod.com/page/hook/Add).
 
 ## Arguments
 * `event: string` - the event name.

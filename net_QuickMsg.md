@@ -22,6 +22,7 @@ net.Start('SendAge')
 net.SendToServer()
 ```
 can be replaced with
+
 ```lua
 net.QuickMsg('SendAge', 3, true)
 ```
