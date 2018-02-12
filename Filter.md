@@ -1,5 +1,5 @@
 ```lua
-Filter(predicate: function(any) -> bool, tables...) -> (table-of-any or table-of-tables)
+Filter(predicate: function[any -> bool], tables...) -> {any} or {{any}}
 ```
 
 Filters the provided tables.  
