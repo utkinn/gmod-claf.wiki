@@ -10,7 +10,7 @@ Source table is not modified. This function returns the modified table copy.
 ```lua
 -- Keep even numbers only
 local strings = { A = 'blabla', B = 'foo' }
-local filtered = FilterKeyed(players, function(k, v) (return string.len(v) == 3) end)
+local filtered = FilterKeyed(players, function(k, v) return string.len(v) == 3 end)
 PrintTable(filtered)
 
 --[[ Output:
