@@ -21,3 +21,6 @@ PrintTable(numbers)
 10
 ]]
 ```
+
+## See also
+* [`FilterKeyed()`](FilterKeyed) - for filtering non-sequential (keyed) tables.
