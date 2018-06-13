@@ -2,7 +2,7 @@
 IsOdd(number) -> bool
 ```
 
-Returns `true` if `x` is odd, `false` otherwise.
+Returns `true` if `number` is odd, `false` otherwise.
 
 ## See also:
 * [`IsEven()`](IsEven)
