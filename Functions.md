@@ -3,7 +3,7 @@ List of all CLAF functions.
 
 ## New functions ([`lib.lua`](https://github.com/javabird25/gmod-claf/blob/master/lua/claf/lib.lua), [`enums.lua`](https://github.com/javabird25/gmod-claf/blob/master/lua/claf/enums.lua))
 * [`Hook()`](Hook): improved `hook.Add()`
-* [`ErrorIfNil()`](ErrorIfNil): throws error if `nil` passed inside it
+* [`ErrorIfNil()`](ErrorIfNil): throws error if `nil` passed to it
 * [`Enum()`](Enum): create an enum
 * [`Flags()`](Flags): create a flag set
 * [`TODO()`](TODO): throw error 'not implemented'
