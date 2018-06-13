@@ -2,7 +2,7 @@
 f(string) -> string
 ```
 
-`f()` replaces templates with variable names by their values and returns the result.
+`f()` replaces templates with variable names by their values in a string and returns the result.
 Template looks like this:
 ```
 {foo}
