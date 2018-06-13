@@ -2,13 +2,15 @@
 f(string) -> string
 ```
 
-`f()` replaces templates with variable names by their values in a string and returns the result.
-Template looks like this:
+`f()` replaces templates with variable names by coresponding values in a string and returns the result.  
+A template looks like "`{foo}`", where `foo` is the variable name which value you want to insert into the string.  
+For better code, omit braces when calling this function
+```lua
+f'foo = {foo}'
+-- is better than
+f('foo = {foo}')
 ```
-{foo}
-```
-where `foo` is the variable name which value you want to insert into the string.  
-For better code, omit braces when calling this function unless you want to load a string from variable:
+unless you want to load a string from variable
 ```lua
 local str = '2 + 2 = {result}'
 local result = 2 + 2
