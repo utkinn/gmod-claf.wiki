@@ -2,17 +2,17 @@
 List of all CLAF functions.
 
 ## New functions ([`lib.lua`](https://github.com/javabird25/gmod-claf/blob/master/lua/claf/lib.lua), [`enums.lua`](https://github.com/javabird25/gmod-claf/blob/master/lua/claf/enums.lua))
-* [`Hook()`](Hook)
-* [`ErrorIfNil()`](ErrorIfNil)
-* [`Enum()`](Enum)
-* [`Flags()`](Flags)
-* [`TODO()`](TODO)
-* [`Signal()`](Signal)
-* [`net.QuickMsg()`](net_QuickMsg)
-* [`IsEven()`](IsEven)
-* [`IsOdd()`](IsOdd)
-* [`Try()`](Try)
-* [`f()`](f)
+* [`Hook()`](Hook): improved `hook.Add()`
+* [`ErrorIfNil()`](ErrorIfNil): throws error if `nil` passed inside it
+* [`Enum()`](Enum): create an enum
+* [`Flags()`](Flags): create a flag set
+* [`TODO()`](TODO): throw error 'not implemented'
+* [`Signal()`](Signal): short version of `net.Start(); net.Send()`
+* [`net.QuickMsg()`](net_QuickMsg): short version of `net.Start(); net.Write...(); net.Send()`
+* [`IsEven()`](IsEven): is the passed number even?
+* [`IsOdd()`](IsOdd): is the passed number odd?
+* [`Try()`](Try): handle errors in a code block
+* [`f()`](f): substitute values in strings
 
 ## Aliases ([`aliases.lua`](https://github.com/javabird25/gmod-claf/blob/master/lua/claf/aliases.lua))
 Functions that just call another functions.
