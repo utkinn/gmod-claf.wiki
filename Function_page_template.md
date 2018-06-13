@@ -9,3 +9,11 @@
 
     ## Returns
     * `any` - description.
+
+    ## Example
+
+    ```
+    ```
+
+    ## See also
+    * [`()`]()
