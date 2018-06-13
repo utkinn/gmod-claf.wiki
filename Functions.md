@@ -12,6 +12,7 @@ List of all CLAF functions.
 * [`IsEven()`](IsEven)
 * [`IsOdd()`](IsOdd)
 * [`Try()`](Try)
+* [`f()`](f)
 
 ## Aliases ([`aliases.lua`](https://github.com/javabird25/gmod-claf/blob/master/lua/claf/aliases.lua))
 Functions that just call another functions.
