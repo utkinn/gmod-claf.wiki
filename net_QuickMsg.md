@@ -9,6 +9,8 @@ net.Start(networkString)
 net.Send(ToServer)()
 ```
 
+> **Warning:** You should use `net.Read()` instead of typed reading functions (`net.ReadBool()`, `net.ReadString()`, etc.) in the corresponding `net.Receive()`, as `net.QuickMsg()` uses [`net.WriteType()`](http://wiki.garrysmod.com/page/net/WriteType) for writing data.
+
 ## Arguments
 * `networkString: string` - the network string to use.
 * `receiver: Player(serverside only)` - the receiver of the message.
