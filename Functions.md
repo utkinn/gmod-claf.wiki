@@ -12,6 +12,7 @@ List of all CLAF functions.
 * [`IsEven()`](IsEven): is the passed number even?
 * [`IsOdd()`](IsOdd): is the passed number odd?
 * [`Try()`](Try): handle errors in a code block
+* `f()`: deprecated, renamed to [`fmt()`](fmt)
 * [`fmt()`](fmt): substitute values in strings
 
 ## Aliases ([`aliases.lua`](https://github.com/javabird25/gmod-claf/blob/master/lua/claf/aliases.lua))
