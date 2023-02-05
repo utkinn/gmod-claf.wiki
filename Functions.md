@@ -27,6 +27,8 @@ Means of functional programming for making your code easier and shorter.
 * [`Map()`](Map)
 * [`Filter()`](Filter)
 * [`FilterKeyed()`](FilterKeyed)
+* [`Reduce()`](Reduce)
+* [`Sum()`](Sum)
 * [`Any()`](Any)
 * [`All()`](All)
 * [`None()`](None)
