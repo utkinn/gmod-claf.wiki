@@ -34,6 +34,7 @@ Means of functional programming for making your code easier and shorter.
 * [`One()`](One)
 * [`Few()`](Few)
 * [`Zip()`](Zip)
+* [`Flatten()`](Flatten)
 * [`Max()`](Max)
 * [`Min()`](Min)
 
