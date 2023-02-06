@@ -49,7 +49,7 @@ end,
 -- finally
 function()
     closeFile 'users.db'
-end
+end)
 
 -- Table call syntax
 Try {
