@@ -42,29 +42,15 @@ local hidingSpots = Pipe(areas)
 ## Returns
 * `PipeObj` - object with methods that perform transformations.
 
-## Transformations
-Methods listed below return `PipeObj`, allowing to chain multiple transformations.
-They mostly replicate their global counterparts.
-See the [Functions page](functions) for their documentation.
+## Available methods
+`Pipe` supports any function that:
+1. Is available globally
+2. Accepts a table as its first argument
+3. Optionally accepts additional arguments
+4. Returns some kind of a result.
+   - If a table is returned, it will be wrapped in a `PipeObj` allowing continue the transformation chain.
+   - If something else other than a table is returned, it will be used as the entire `Pipe` chain's result.
 
-- `Map(editor: function[any -> any])`
-- `Filter(predicate: function[any -> bool])`
-- `FilterKeyed(predicate: function[any -> bool])`
-- `Flatten()`
-- `Reverse()`
+Most of CLAF's ["Functional programming" functions](Functions) match these criteria. You can also make your own functions for using them with `Pipe`, as long as they match all requirements.
 
-## Terminators
-Methods listed below terminate the pipe.
-They mostly replicate their global counterparts.
-See the [Functions page](functions) for their documentation.
-
-- `ToTable()`
-- `Any()`
-- `All()`
-- `None()`
-- `Count(predicate: function[any -> bool])`
-- `One()`
-- `Few()`
-- `Min()`
-- `Max()`
-- `Sum()`
+Additionaly, `PipeObj` has a `ToTable` method that returns the resulting table after all transformations.
