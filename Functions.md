@@ -41,8 +41,6 @@ Means of functional programming for making your code easier and shorter.
 * [`Min()`](Min)
 * [`Pipe()`](Pipe)
 
-## Functional pipe
-
 ## Assertions ([`assertions.lua`](https://github.com/javabird25/gmod-claf/blob/master/lua/claf/assertions.lua))
 Assertions are the instructions which check conditions and throw errors if they're false. This is handy in automatic tests.
 * [`assertNot()`](assertNot)
