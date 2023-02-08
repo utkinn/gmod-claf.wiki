@@ -12,7 +12,7 @@ If sorter returns `true`, `a` is assumed to be less than `b`.
 
 ## Example
 
-```
+```lua
 local t = { 3, 1, 2 }
 PrintTable(SortedDesc(t))
 -- Prints 3, 2, 1
