@@ -27,8 +27,10 @@ Means of functional programming for making your code easier and shorter.
 
 * [`Take()`](Take)
 * [`TakeWhile()`](TakeWhile)
+* [`TakeRight()`](TakeRight)
 * [`TakeRightWhile()`](TakeRightWhile)
 * [`Drop()`](Drop)
+* [`DropWhile()`](DropWhile)
 * [`DropRight()`](DropRight)
 * [`DropRightWhile()`](DropRightWhile)
 * [`Map()`](Map)
