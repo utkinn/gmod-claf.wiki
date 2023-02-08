@@ -6,7 +6,7 @@ Returns a copy of table with `n` elements taken from the beginning. Returns a co
 
 ## Example
 
-```
+```lua
 PrintTable(Take({ 1, 2, 3, 4, 5 }, 3))
 -- Prints 1, 2, 3
 ```
