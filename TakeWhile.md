@@ -2,7 +2,7 @@
 TakeWhile<T>(source: {T}, predicate: function[T -> bool]) -> {T}
 ```
 
-Creates a slice of array with elements taken from the beginning. Elements are taken until `predicate` returns a falsy value.
+Creates a copy of table with elements taken from the beginning. Elements are taken until `predicate` returns a falsy value.
 
 ## Example
 
