@@ -24,6 +24,13 @@ Functions that just call another functions.
 
 ## Functional programming ([`functional.lua`](https://github.com/javabird25/gmod-claf/blob/master/lua/claf/functional.lua), [`pipe.lua`](https://github.com/javabird25/gmod-claf/blob/master/lua/claf/pipe.lua))
 Means of functional programming for making your code easier and shorter.
+
+* [`Take()`](Take)
+* [`TakeWhile()`](TakeWhile)
+* [`TakeRightWhile()`](TakeRightWhile)
+* [`Drop()`](Drop)
+* [`DropRight()`](DropRight)
+* [`DropRightWhile()`](DropRightWhile)
 * [`Map()`](Map)
 * [`Filter()`](Filter)
 * [`FilterKeyed()`](FilterKeyed)
@@ -39,6 +46,11 @@ Means of functional programming for making your code easier and shorter.
 * [`Flatten()`](Flatten)
 * [`Max()`](Max)
 * [`Min()`](Min)
+* [`First()`](First)
+* [`Last()`](Last)
+* [`Sorted()`](Sorted)
+* [`SortedDesc()`](SortedDesc)
+* [`Reversed()`](Reversed)
 * [`Pipe()`](Pipe)
 
 ## Assertions ([`assertions.lua`](https://github.com/javabird25/gmod-claf/blob/master/lua/claf/assertions.lua))
