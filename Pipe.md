@@ -51,6 +51,6 @@ local hidingSpots = Pipe(areas)
    - If a table is returned, it will be wrapped in a `PipeObj` allowing continue the transformation chain.
    - If something else other than a table is returned, it will be used as the entire `Pipe` chain's result.
 
-Most of CLAF's ["Functional programming" functions](Functions) match these criteria. You can also make your own functions for using them with `Pipe`, as long as they match all requirements.
+Most of CLAF's "Functional programming" functions match these criteria. You can also make your own functions for using them with `Pipe`, as long as they match all requirements.
 
 Additionaly, `PipeObj` has a `ToTable` method that returns the resulting table after all transformations.
