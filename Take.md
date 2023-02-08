@@ -13,4 +13,5 @@ PrintTable(Take({ 1, 2, 3, 4, 5 }, 3))
 
 ## See also
 * [`TakeWhile()`](TakeWhile)
+* [`TakeRight()`](TakeRight)
 * [`TakeRightWhile()`](TakeRightWhile)
